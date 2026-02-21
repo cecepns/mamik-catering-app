@@ -1,0 +1,51 @@
+# Dependencies - EAS runs npm install on server
+node_modules
+node_modules/
+**/node_modules
+**/node_modules/
+
+# Expo/React Native
+.expo/
+dist/
+web-build/
+
+# Build outputs
+*.log
+npm-debug.log*
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test & coverage
+coverage/
+.nyc_output/
+__tests__/
+*.test.js
+*.test.jsx
+*.spec.js
+*.spec.jsx
+
+# Env files (use EAS Secrets instead)
+.env
+.env.local
+.env.*.local
+
+# Git
+.git/
+.gitignore
+
+# Documentation (optional)
+*.md
+!README.md
+
+# Native folders - EAS runs prebuild
+android/
+ios/

@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Mamik Katering",
+    "slug": "mamik-katering-app",
+    "version": "1.0.0",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2d7a3e"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#2d7a3e"
+      },
+      "package": "com.cecepns29.mamikkateringapp"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5d588913-02c7-44ae-b2e2-f5b558bb89be"
+      }
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
